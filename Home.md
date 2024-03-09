@@ -14,7 +14,7 @@ This repository contains the sources for these modules. Feel free to raise an is
 To use the modules, include the following url to you application:
 
 ```
-https://gerstrongmodules.github.io/[alpha/beta/additional]
+https://germanswordmodules.github.io/[alpha/beta/additional]
 ```
 
 # Helfen?
