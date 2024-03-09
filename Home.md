@@ -1,5 +1,3 @@
-Welcome!
-
 # GermanSwordModules
 
 This repository contains several German Sword modules (for AndBible, BibleTime, Xiphos, ...) created from public domain and free sources. 
